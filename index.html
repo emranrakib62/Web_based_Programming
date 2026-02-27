@@ -1,29 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-<title>
-    2nd Class
-</title>
-    </head>
-       
-    <body>
-<div class="menu">
-    <p>This is header</p>
-</div>
+<head>
+    <title>2nd Class</title>
 
-<div class="menu">
-    <p>This is Menu</p>
-</div>
+    <style>
+        .head{
+            width: 100%;
+            height: 100px;
+            background-color: antiquewhite;
+        }
 
-<div class="menu">
-    <p>This is Left Sidebar</p>
-</div>
+        .menu{
+            width: 100%;
+            height: 100px;
+            background-color: blueviolet;
+        }
 
-<div class="menu">
-    <p>This is Content</p>
-</div>
+        .container{
+            display: flex;
+        }
 
+        .left{
+            width: 50%;
+            height: 100px;
+            background-color: bisque;
+        }
 
+        .content{
+            width: 50%;
+            height: 100px;
+            background-color: cadetblue;
+        }
 
-    </body>
-    </html>
+        .footer{
+            width: 100%;
+            height: 100px;
+            background-color: rgb(97, 173, 30);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="head">
+        <p>This is Header</p>
+    </div>
+
+    <div class="menu">
+        <p>This is Menu</p>
+    </div>
+
+    <div class="container">
+        <div class="left">
+            <p>This is Left Sidebar</p>
+        </div>
+
+        <div class="content">
+            <p>This is Content</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>This is Footer</p>
+    </div>
+
+</body>
+</html>

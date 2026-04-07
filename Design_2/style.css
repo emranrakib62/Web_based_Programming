@@ -1,0 +1,85 @@
+.head{
+  top:0px;
+  left:0%;
+  width:100%;
+  position:absolute;
+  height:100px;
+  display:flex;
+  justify-content:space-around;
+
+  
+}
+.menu{
+  top:100px;
+  left:0%;
+  width:100%;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+}
+.sbarl{
+  top:200px;
+  left:0%;
+  width:30%;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+}
+.container{
+  top:200px;
+  left:30%;
+  width:40%;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+}
+.sbarr{
+  top:200px;
+  left:70%;
+  width:40%;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+}
+.foot{
+  top:300px;
+  left:0%;
+  width:50%;
+  font-size: large;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+}
+.icon{
+  top:300px;
+  right:0%;
+  width:50%;
+  position:absolute;
+  height:100px;
+  border:1px solid black;
+  display:flex;
+  background-color: blue;
+  justify-content:center;
+  align-items:center;
+  
+}
